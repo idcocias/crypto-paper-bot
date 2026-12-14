@@ -2,12 +2,12 @@
 
 **Stare:** ÎNCHEIAT  
 **Perioadă:** 2026-10-26 06:00 → 2026-11-25 06:00 UTC  
-**Actualizat:** 2026-12-13 16:28 UTC
+**Actualizat:** 2026-12-14 06:41 UTC
 
 | | Valoare | Rezultat |
 |---|---:|---:|
 | Bot | 898.98 € | -101.02 € (-10.1%) |
-| Buy & hold (50% BTC / 50% ETH) | 640.47 € | -359.53 € (-36.0%) |
+| Buy & hold (50% BTC / 50% ETH) | 638.83 € | -361.17 € (-36.1%) |
 
 - Tranzacții închise: **19**, câștigătoare: **4** (21%)
 - Comisioane plătite: **72.42 €**
