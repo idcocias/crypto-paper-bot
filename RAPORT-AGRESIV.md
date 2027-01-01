@@ -2,12 +2,12 @@
 
 **Stare:** OPRIT de kill switch (-70%)  
 **Perioadă:** 2026-10-26 06:15 → 2026-11-25 06:15 UTC  
-**Actualizat:** 2027-01-01 00:13 UTC
+**Actualizat:** 2027-01-01 07:09 UTC
 
 | | Valoare | Rezultat |
 |---|---:|---:|
 | Bot agresiv | 296.84 € | -703.16 € (-70.3%) |
-| Buy & hold (BTC/ETH/SOL/DOGE, câte 25%) | 663.86 € | -336.14 € (-33.6%) |
+| Buy & hold (BTC/ETH/SOL/DOGE, câte 25%) | 665.48 € | -334.52 € (-33.5%) |
 
 - Tranzacții închise: **174**, câștigătoare: **18** (10%)
 - Lichidări: **0**
